@@ -22,22 +22,18 @@
     "changedAt": "2026-11-10T10:03:02.532Z"
   },
   "https://shop.travelerscompanyusa.com/collections/20th-anniversary/products/travelers-notebook-card-size-20th-anniversary-set-brown": {
-    "verdict": "SOLD OUT",
+    "verdict": "IN STOCK",
     "title": "20th Anniversary Card Size Set Brown - TRAVELER'S COMPANY USA",
     "items": [
       {
         "name": "20th Anniversary Card Size Set Brown",
         "price": "98.00 USD",
-        "availability": "OutOfStock"
+        "availability": "InStock"
       }
     ],
-    "labels": [
-      "Currently Unavailable"
-    ],
-    "buyButton": "Unavailable (switched off)",
-    "notes": [
-      "Next restock on 12/15 at 10:00 AM PT."
-    ],
-    "changedAt": "2026-12-15T00:43:43.673Z"
+    "labels": [],
+    "buyButton": "Add to Cart",
+    "notes": [],
+    "changedAt": "2026-12-15T18:25:02.228Z"
   }
 }
